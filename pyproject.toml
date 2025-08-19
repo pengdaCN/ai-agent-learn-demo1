@@ -1,0 +1,12 @@
+[project]
+name = "d250819"
+version = "0.1.0"
+description = "学习ai agent"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=0.3.27",
+    "langchain-deepseek>=0.1.4",
+    "nodebook>=0.3.1",
+    "python-dotenv>=1.1.1",
+]
